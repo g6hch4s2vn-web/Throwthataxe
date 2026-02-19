@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Throw That Axe In A Circle</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Throw That Axe In A Circle</h1>
+  <nav>
+    <a href="#pricing">Pricing</a>
+    <a href="#waiver">Safety Waiver</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Axe Throwing • Urban • Raw</h2>
+  <p>Private lanes. Safe throws. Real competition.</p>
+</section>
+
+<section id="pricing">
+  <h2>Lanes & Pricing</h2>
+  <ul>
+    <li>1 Lane (1–4 throwers) – $40/hr</li>
+    <li>2 Lanes – $75/hr</li>
+    <li>3 Lanes – $105/hr</li>
+  </ul>
+</section>
+
+<section id="waiver">
+  <h2>Safety Waiver</h2>
+  <p>All participants must complete a safety waiver before throwing.</p>
+  <button>Complete Safety Waiver</button>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Owned and operated by Craig Rich and Nicholas Cline.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: throwthataxeinacircle@gmail.com</p>
+  <p>Phone: (910) 382-1843</p>
+
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<section class="coming-soon">
+  <h2>Coming Soon</h2>
+  <p>Up to 8 lanes coming soon!</p>
+</section>
+
+<footer>
+  <p>Chat with us on Facebook & Instagram</p>
+  <p>@Throw That Axe In A Circle</p>
+</footer>
+
+</body>
+</html>
